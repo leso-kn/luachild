@@ -1,7 +1,8 @@
 package = "luachild"
-version = "0.1-1"
+version = "0.1-3"
 source = {
   url = "git://github.com/pocomane/luachild",
+  tag = "v0.1",
 }
 description = {
   summary = "Spawn sub-processes and communicate with them through pipes.",
